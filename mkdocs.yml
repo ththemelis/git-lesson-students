@@ -1,0 +1,76 @@
+site_name: Git και GitHub για αρχάριους
+site_description: Εισαγωγικό μάθημα Git και GitHub για σπουδαστές ΣΑΕΚ
+# Συμπληρώστε το όταν δημοσιεύσετε το site:
+# site_url: https://USERNAME.github.io/git-lesson-students/
+
+theme:
+  name: material
+  language: el
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Σκούρο θέμα
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Ανοιχτό θέμα
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Αρχική: index.md
+  - Μέρος 1 - Τα βασικά:
+      - 1. Τι είναι το Git: meros-1/ti-einai-to-git.md
+      - 2. Εγκατάσταση και ρύθμιση: meros-1/egkatastasi.md
+      - 3. Τα πρώτα commits: meros-1/prota-commits.md
+      - 4. Διορθώσεις και .gitignore: meros-1/diorthoseis.md
+      - 5. Ανέβασμα στο GitHub: meros-1/github.md
+      - Άσκηση 1: meros-1/askisi-1.md
+  - Μέρος 2 - Συνεργασία:
+      - 6. Branches και merge: meros-2/branches.md
+      - 7. Conflicts: meros-2/conflicts.md
+      - 8. Συνεργασία στο GitHub: meros-2/synergasia.md
+      - 9. Git μέσα από το VS Code: meros-2/vscode.md
+      - 10. Το repository ως portfolio: meros-2/portfolio.md
+      - Άσκηση 2 (σε ζευγάρια): meros-2/askisi-2.md
+  - Αναφορά:
+      - Οι εντολές με μια ματιά: anafora/entoles.md
+      - Συχνά προβλήματα: anafora/provlimata.md
+      - Γλωσσάρι: anafora/glossari.md
