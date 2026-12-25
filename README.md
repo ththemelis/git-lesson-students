@@ -2,7 +2,7 @@
 
 Εισαγωγικό μάθημα δύο τρίωρων για σπουδαστές ΣΑΕΚ, φτιαγμένο με [MkDocs](https://www.mkdocs.org/) και το θέμα Material.
 
-Οι σελίδες του μαθήματος βρίσκονται στον φάκελο `docs/`. Ξεκινήστε από το [docs/index.md](docs/index.md).
+Οι σελίδες του μαθήματος βρίσκονται στον φάκελο `docs/`. Το μάθημα διαβάζεται στο <https://ththemelis.github.io/git-lesson-students/>. Αν προτιμάτε τα αρχεία, ξεκινήστε από το [docs/index.md](docs/index.md).
 
 ## Τοπική προβολή
 
@@ -25,12 +25,6 @@ py -m venv .venv
 
 Το site ανοίγει στο <http://127.0.0.1:8000>.
 
-## Δημοσίευση στο GitHub Pages
+## Δημοσίευση
 
-Αφού ανεβάσετε τον φάκελο σε repository στο GitHub:
-
-```bash
-mkdocs gh-deploy
-```
-
-Η εντολή χτίζει το site και το ανεβάζει στο branch `gh-pages`. Την πρώτη φορά ελέγξτε ότι στο **Settings → Pages** είναι επιλεγμένο το branch `gh-pages`.
+Κάθε push στο `main` χτίζει το site και το ανεβάζει στο branch `gh-pages`, από όπου το δημοσιεύει το GitHub Pages.

@@ -1,7 +1,6 @@
 site_name: Git και GitHub για αρχάριους
 site_description: Εισαγωγικό μάθημα Git και GitHub για σπουδαστές ΣΑΕΚ
-# Συμπληρώστε το όταν δημοσιεύσετε το site:
-# site_url: https://USERNAME.github.io/git-lesson-students/
+site_url: https://ththemelis.github.io/git-lesson-students/
 
 theme:
   name: material

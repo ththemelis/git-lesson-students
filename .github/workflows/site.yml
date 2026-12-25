@@ -1,0 +1,25 @@
+name: Δημοσίευση site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: mkdocs build --strict
+      # Ανεβάζει το έτοιμο site στο branch gh-pages
+      - run: mkdocs gh-deploy --force
